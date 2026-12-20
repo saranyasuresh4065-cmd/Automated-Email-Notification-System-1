@@ -24,3 +24,6 @@ An automated email notification system built using n8n, Docker, and Gmail. It co
 
 ## Project Status
 Completed and tested successfully.
+## Workflow Screenshot
+
+![n8n Workflow](workflow.png)
